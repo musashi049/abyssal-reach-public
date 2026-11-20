@@ -1,0 +1,28 @@
+name: Share a guide or tip
+description: Tell other pilots what you found
+title: "[Guide] "
+labels: ["community-guide"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not post code, game files, passwords or recovery codes. Keep it friendly."
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: "e.g. Hollow Gunner with a Medic and Guardian"
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: Your guide or tip
+    validations:
+      required: true
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: This is my own writing and the owner may publish it in this guide.
+          required: true
