@@ -38,7 +38,7 @@ flowchart BT
 | **Skirmish** | Survive the onslaught for 40 seconds. |
 | **Elite hunt** | 45 seconds of heavier foes: Husk Carriers and Veil Stalkers join from the start. |
 | **Warden** | 25 seconds of waves, then the boss that guards a relic. |
-| **Final** | 30 seconds of waves, then the Maw. |
+| **Final** | 30 seconds of waves, then the First Gunner. |
 
 | Relic | Won at | Power for the whole squad |
 |---|---|---|
