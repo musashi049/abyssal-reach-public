@@ -23,8 +23,8 @@ A Warden waits at the end of every relic sector and in the Maw. It holds its pla
 | Warden | Sector | Tier | What makes it different | Reward |
 |---|---|:-:|---|---|
 | **The Hollow Gunner** | Ember Sanctum | 2 | The Act One boss: an echo of the Gunner vessel. Summons **Phantom Gunners** and fires **Overdrive** (below). | Ember Relic |
-| **The Tide Warden** | Tidewarden's Rest | 3 | The three standard attacks; wears the blue of the Tide Relic. | Tide Relic |
-| **The Howling Hollow** | Howling Reach | 4 | The three standard attacks, tougher; wears the pale violet of the Gale Relic. | Gale Relic |
+| **The Tide Warden** | Tidewarden's Rest | 3 | The three standard attacks; wears the deep blue of the Tide Relic. | Tide Relic |
+| **The Howling Hollow** | Howling Reach | 4 | The three standard attacks, tougher; wears the teal of the Gale Relic. | Gale Relic |
 | **The First Gunner** | The Maw | 5 | The Hollow Gunner's gifts, bigger: 2.2× health, attacks a third more often, Overdrive about every 9 seconds (4 seconds long), and a phantom pair every 5 seconds. | Ends the campaign |
 
 ### The Hollow Gunner
@@ -41,6 +41,16 @@ Not the first Gunner himself, but his oldest echo. It fights with the Gunner's g
 </p>
 
 > Each Warden wears the colour of the relic it guards. More forms that echo other vessels are planned: see [the lore](lore.md).
+
+### Signature attacks
+
+Each relic Warden has its own special, announced by a banner, on top of its other attacks (about every 10 seconds).
+
+| Warden | Special | How it works | How to survive it |
+|---|---|---|---|
+| **The Hollow Gunner** (Ember) | **Cinder Burst** | A great fire orb (20 damage) flies at a vessel, then bursts short of it into a ring of 12 embers (9 damage each). | Move away from the orb early, then slip between the embers. |
+| **The Tide Warden** (Tide) | **Tidal Wave** | A wall of water orbs (12 damage) sweeps down the screen with one opening. | Find the gap and go through it. |
+| **The Howling Hollow** (Gale) | **Cyclone** | For 3 seconds, two spinning arms of wind orbs (10 damage), while the wind shoves every vessel sideways. | Watch the streaks, lean against the wind and weave between the arms. |
 
 ### Overdrive heat sensing
 
