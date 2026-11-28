@@ -23,7 +23,7 @@ A Warden waits at the end of every relic sector and in the Maw. It holds its pla
 | Warden | Sector | Tier | What makes it different | Reward |
 |---|---|:-:|---|---|
 | **The Hollow Gunner** | Ember Sanctum | 2 | The Act One boss: an echo of the Gunner vessel. Summons **Phantom Gunners** and fires **Overdrive** (below). | Ember Relic |
-| **The Tide Warden** | Tidewarden's Rest | 3 | The three standard attacks; wears the deep blue of the Tide Relic. | Tide Relic |
+| **The Tide Warden** | Tide Warden's Rest | 3 | The three standard attacks; wears the deep blue of the Tide Relic. | Tide Relic |
 | **The Howling Hollow** | Howling Reach | 4 | The three standard attacks, tougher; wears the teal of the Gale Relic. | Gale Relic |
 | **The First Gunner** | The Maw | 5 | The Hollow Gunner's gifts, bigger: 2.2× health, attacks a third more often, Overdrive about every 9 seconds (4 seconds long), and a phantom pair every 5 seconds. | Ends the campaign |
 
@@ -32,7 +32,7 @@ A Warden waits at the end of every relic sector and in the Maw. It holds its pla
 Not the first Gunner himself, but his oldest echo. It fights with the Gunner's gifts:
 
 - **Phantom Gunners (its passive attack).** Every 8 seconds it summons a pair of phantoms. They fire fast and fade after 4.5 seconds.
-- **Overdrive (its ultimate).** About every 14 seconds a banner announces it, and for 3 seconds it pours a stream of aimed shots, 8 damage each, at the nearest pilot. Its other attacks pause while it lasts. Keep moving sideways.
+- **Overdrive (its ultimate).** About every 14 seconds a HOLLOW OVERDRIVE banner announces it, and for 3 seconds it pours a stream of aimed shots, 8 damage each, at the nearest pilot. Its other attacks pause while it lasts. Keep moving sideways.
 
 <p align="center">
   <img src="../assets/screens/boss.jpg" alt="The Hollow Gunner with two half-transparent Phantom Gunners beside it" width="38%">

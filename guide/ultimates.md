@@ -11,8 +11,8 @@ Every vessel has a **skill** that recharges on a timer, and an **ultimate** that
 | Vessel | Ultimate | What it does |
 |---|---|---|
 | Ember Lancer (Gunner) | **Bullet Storm** | For 4 seconds, fires a 3-way spread at the skill's boosted rate. |
-| Lantern Wisp (Medic) | **Sanctuary** | Instantly fully heals and revives every pilot, anywhere on the screen, and shields them from harm for 2 seconds. (Three times the skill's range.) |
-| Bastion (Guardian) | **Aegis** | Every living pilot gets a shield for 10 seconds. |
+| Lantern Wisp (Medic) | **Sanctuary** | Instantly fully heals and revives every pilot within a wide ring (three times the skill's range), and shields them from harm for 2 seconds. |
+| Bastion (Guardian) | **Aegis** | Every living pilot near the Bastion gets a shield for 10 seconds. |
 | Longspine (Sniper) | **Annihilator** | A thick rail beam up the screen that pierces everything for 42 damage. |
 | Hollow Bell (Bomber) | **Minefield** | Lays 12 large mines across the screen (blast radius 200). Tap the ultimate again to set them all off at once, or they detonate after 8 seconds or when a foe touches one. |
 | Tinker's Gyre (Engineer) | **Fortress** | Builds three turrets at once, lasting 15 seconds each. |

@@ -14,7 +14,7 @@ flowchart BT
   hollow --> tidegate(["Drowned Lanterns"])
   ember -. "Ember Relic breaks the seal" .-> tidegate
   ember --> veil{{"The Grey Veil"}}
-  tidegate --> tide(("Tidewarden's Rest<br/>Warden · Tide Relic"))
+  tidegate --> tide(("Tide Warden's Rest<br/>Warden · Tide Relic"))
   veil --> gale(("Howling Reach<br/>Warden · Gale Relic"))
   tide --> maw[["The Maw<br/>sealed: needs Tide + Gale"]]
   gale --> maw
@@ -29,7 +29,7 @@ flowchart BT
 | Ember Sanctum | Ashfall Verge | Warden | 2 | |
 | Drowned Lanterns | The Pale Expanse | Skirmish | 3 | Ember Relic |
 | The Grey Veil | The Pale Expanse | Elite hunt | 3 | |
-| Tidewarden's Rest | The Pale Expanse | Warden | 3 | |
+| Tide Warden's Rest | The Pale Expanse | Warden | 3 | |
 | Howling Reach | The Pale Expanse | Warden | 4 | Ember Relic |
 | The Maw | Heart of the Void | Final | 5 | Tide and Gale Relics |
 
@@ -43,7 +43,7 @@ flowchart BT
 | Relic | Won at | Power for the whole squad |
 |---|---|---|
 | **Ember** | Ember Sanctum | +20% damage |
-| **Tide** | Tidewarden's Rest | +25% maximum health |
+| **Tide** | Tide Warden's Rest | +25% maximum health |
 | **Gale** | Howling Reach | +15% speed, and powers recharge 20% faster |
 
 <p align="center">
@@ -63,4 +63,4 @@ The host can change it between sectors, in the Camp or on the map. It works the 
 | **Hunter** | ×1.35 | ×1.4 | ×1.25 | faster, more often | 8 | ×1 | ×1.5 |
 | **Abyssal** | ×1.8 | ×1.9 | ×1.5 | fastest, most often | 6 | ×0.85 | ×2 |
 
-Bigger squads face more: every extra pilot adds 30% to enemy health and 45% to a Warden's, and the swarm arrives faster.
+Bigger squads face more: every extra pilot adds 50% to enemy health and 70% to a Warden's, and the swarm arrives faster. A lone pilot faces a shorter final boss.

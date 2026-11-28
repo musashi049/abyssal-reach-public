@@ -3,7 +3,7 @@
 *Every foe, its health, speed and attacks*  ·  [Back to the guide](../README.md)
 
 
-The foes of the Reach. Health is the base value on Knight for a solo pilot; it grows by 30% for every extra pilot and by 6% per threat tier.
+The foes of the Reach. Health is the base value on Knight for a solo pilot; it grows by 50% for every extra pilot and by 12% per threat tier.
 
 <table>
 <tr><th width="150">Foe</th><th>Details</th></tr>

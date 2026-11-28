@@ -42,6 +42,8 @@ The host picks a sector on **the map** and presses **Embark**. Clearing a sector
 | Skill | Right soul orb (glows when ready) | `Z` or `Space` |
 | Ultimate | Left soul orb (charges over time and with kills) | `X` |
 | Settings | Settings button, bottom-right of the menu | same |
+| Pause and menu | ❚❚ at the top of the battle (pauses when you fly alone) | same |
+| Invite a friend | Invite button in the camp shares a link that opens your squad | same |
 | Sound | ♪ button, bottom-left | ♪ button, bottom-left |
 
 On a phone the skill and ultimate are two soul orbs below the play area; the joystick is optional. Settings (music and effects volume, brightness, text size, button and joystick size) are kept on the device. Phones that support vibration buzz when you are hit (iPhones cannot).
@@ -72,4 +74,4 @@ A locked phone, a reload or a lost connection does **not** cost your seat. Your 
 - **Mix roles.** A Medic, a Guardian and a damage dealer outlast ten of the same.
 - **The Scout's marks matter.** Marked foes take +50% damage from everyone.
 - **Watch the line, not just the foes.** A swarm that slips past hurts more than a bullet.
-- **Start on Pilgrim** to learn the vessels, then raise the difficulty.
+- **Start on Pilgrim** (the default when you fly alone) to learn the vessels, then raise the difficulty.

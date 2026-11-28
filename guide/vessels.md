@@ -23,7 +23,7 @@ Every vessel fires on its own and has one **power** on a recharge timer. **DPS**
 <td align="center"><b>Lantern Wisp</b><br><sub>Medic</sub></td>
 <td>
 <i>Heals allies nearby; revives fallen pilots fast.</i><br><br>
-<b>Health</b> 80 · <b>Speed</b> 240 · <b>Weapon</b> 0.8 damage, 3.3 shots/s · <b>DPS</b> 2.7<br>
+<b>Health</b> 80 · <b>Speed</b> 240 · <b>Weapon</b> 0.8 damage, 6.3 shots/s · <b>DPS</b> 5<br>
 <b>Power — Nano Burst</b> (18s): heals 35 and instantly revives every pilot within range.<br>
 <b>Perk:</b> allies close by regain 4 health per second, and it revives the fallen about 3× faster, from further away.<br>
 <b>Limit:</b> the weakest gun; its healing aura does not heal itself.
@@ -124,7 +124,7 @@ Every vessel fires on its own and has one **power** on a recharge timer. **DPS**
 | Vessel | Role | Health | Speed | DPS | Power | Recharge |
 |---|---|---:|---:|---:|---|---:|
 | Ember Lancer | Gunner | 70 | 230 | 11 | Overdrive | 14s |
-| Lantern Wisp | Medic | 80 | 240 | 2.7 | Nano Burst | 18s |
+| Lantern Wisp | Medic | 80 | 240 | 5 | Nano Burst | 18s |
 | Bastion | Guardian | 160 | 170 | 9.6 | Bulwark | 15s |
 | Longspine | Sniper | 60 | 200 | 8 | Rail Beam | 10s |
 | Hollow Bell | Bomber | 90 | 190 | 3.3 | Carpet Bomb | 16s |
