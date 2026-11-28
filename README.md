@@ -34,7 +34,7 @@
 | [Growing stronger](guide/progression.md) | What clearing sectors gives you |
 | [The world of the Reach](guide/lore.md) | The lore: the Vigil, the corruption, the First Gunner |
 | [Accounts and the leaderboard](guide/accounts.md) | Logging in, the recovery code |
-| [Sound](guide/sound.md) | The three tracks |
+| [Sound](guide/sound.md) | The title and map themes, and the battle music |
 
 ## Share what you found
 
